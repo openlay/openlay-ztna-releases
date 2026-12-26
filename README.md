@@ -5,7 +5,7 @@ This repository holds the install files for the OpenLay ZTNA server: the Control
 ## What you need
 
 - A server with Rocky Linux 9 or AlmaLinux 9, or Ubuntu 24.04 or newer, on x86_64 or ARM64.
-- A fixed public IP address, and a DNS A record that leads to it, such as `vpn.company.com`.
+- A fixed public IP address, and a DNS A record that leads to it, such as `vpn.company.com`. If the domain is on Cloudflare, set this record to **DNS only**: devices can't connect through Cloudflare's proxy.
 - Three ports open to everyone, and not used by anything else on the server: TCP 80, where Let's Encrypt checks the domain; TCP 443 for the Controller; and UDP 443 for the gateway.
 
 ## Install
